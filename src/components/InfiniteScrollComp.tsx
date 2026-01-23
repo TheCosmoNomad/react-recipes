@@ -12,9 +12,9 @@ function InfiniteScrollComp({ width, height }: InfiniteScrollCompProps) {
   return (
     <div className="container mx-auto px-4 py-4">
       <div className="w-full">
-        {images.map((imgUrl) => (
+        {images.map((imgUrl, index) => (
           <ImageWithShimmer
-            key={imgUrl}
+            key={`${imgUrl}-${index}`}
             src={imgUrl}
             alt=""
             width={width}
