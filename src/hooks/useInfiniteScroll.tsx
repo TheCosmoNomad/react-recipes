@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { useInView } from "react-intersection-observer";
-import type { InfiniteScrollProps } from "../types";
+import type { InfiniteScrollBaseProps } from "../types";
 
-function useInfiniteScroll(width: number, height: number): InfiniteScrollProps {
+function useInfiniteScroll(width: number, height: number): Omit<InfiniteScrollBaseProps, "width" | "height"> {
   const [page, setPage] = useState(0);
   const [images, setImages] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
