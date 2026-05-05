@@ -1,0 +1,63 @@
+[
+  {
+    "title": "shooter",
+    "sub": [
+      {
+        "title": "tactical",
+        "sub": [
+          { "title": "csgo" },
+          { "title": "valorant" },
+          { "title": "rainbow 6" }
+        ]
+      },
+      {
+        "title": "arcade",
+        "sub": [
+          {
+            "title": "cod",
+            "sub": [{ "title": "mw2" }, { "title": "cold war" }]
+          },
+          { "title": "battlefield" },
+          { "title": "splitgate" }
+        ]
+      },
+      {
+        "title": "mil-sim",
+        "sub": [{ "title": "pubg" }, { "title": "tarkov" }]
+      }
+    ]
+  },
+  {
+    "title": "rpg",
+    "sub": [
+      {
+        "title": "jrpg",
+        "sub": [
+          {
+            "title": "ff",
+            "sub": [{ "title": "ffvii" }, { "title": "ffxv" }]
+          },
+          {
+            "title": "persona",
+            "sub": [{ "title": "p5 royal" }, { "title": "p3 reload" }]
+          },
+          { "title": "clair obscur expedition 33" }
+        ]
+      },
+      {
+        "title": "crpg",
+        "sub": [{ "title": "baldur's gate" }, { "title": "path of exile" }]
+      },
+      {
+        "title": "western rpg",
+        "sub": [
+          {
+            "title": "mass effect",
+            "sub": [{ "title": "me1" }, { "title": "me2" }, { "title": "me3" }]
+          },
+          { "title": "the elder scrolls" }
+        ]
+      }
+    ]
+  }
+]

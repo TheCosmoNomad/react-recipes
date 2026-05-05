@@ -11,6 +11,9 @@ export function HomePage() {
         <li>
           <Link to="/infinite-scroll/hoc">Infinite Scrolling with HOC + custom hook</Link>
         </li>
+        <li>
+          <Link to="/nested-list">Nested List</Link>
+        </li>
       </ul>
       <h3>TODO</h3>
       <ul>
