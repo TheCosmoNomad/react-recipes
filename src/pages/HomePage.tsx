@@ -1,15 +1,15 @@
 import { Link } from "react-router";
 
-function Home() {
+export function HomePage() {
   return (
     <div>
       <h1>React Recipes</h1>
       <ul>
         <li>
-          <Link to="/scroll-hook">Infinite Scrolling with custom hook</Link>
+          <Link to="/infinite-scroll/custom-hook">Infinite Scrolling with custom hook</Link>
         </li>
         <li>
-          <Link to="/scroll-hoc">Infinite Scrolling with HOC + custom hook</Link>
+          <Link to="/infinite-scroll/hoc">Infinite Scrolling with HOC + custom hook</Link>
         </li>
       </ul>
       <h3>TODO</h3>
@@ -19,5 +19,3 @@ function Home() {
     </div>
   )
 }
-
-export default Home;
